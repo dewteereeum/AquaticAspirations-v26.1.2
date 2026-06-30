@@ -49,10 +49,6 @@ public class FishTankBlockEntityRenderer implements BlockEntityRenderer<FishTank
     public void submit(FishTankBlockEntityRenderState state, PoseStack poseStack, SubmitNodeCollector submitNodeCollector, CameraRenderState camera) {
 
 
-        poseStack.pushPose();
-
-
-
         //FISH
         poseStack.pushPose();
         poseStack.translate(0.5f, 0.6f, 0.5f);
